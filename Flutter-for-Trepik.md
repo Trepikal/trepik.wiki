@@ -6,6 +6,10 @@
 4. Works well with Firebase!
 5. Great Documentation! 
 
+# What are Widgets? 
+
+Think of them as components. Because... they are.
+
 # Notes and Links
 
 For the full story Jack took to figure this stuff out, watch the Net Ninja: https://www.youtube.com/watch?v=1ukSR1GRtMU
